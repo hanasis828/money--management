@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدیریت هزینه‌ها</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<main class="container">
+
+    <header class="page-header">
+        <h1>مدیریت هزینه‌ها</h1>
+        <p>درآمد و هزینه‌های خودت رو مدیریت کن</p>
+    </header>
+
+    <!-- موجودی اولیه -->
+    <section class="card balance-form-card">
+        <h2>تنظیم موجودی اولیه</h2>
+
+        <form id="balance-form">
+            <input
+                    type="text"
+                    id="initial-balance"
+                    inputmode="numeric"
+                    placeholder="مثلاً 5,000,000"
+                    required
+            >
+
+            <button type="submit">ثبت موجودی</button>
+        </form>
+    </section>
+
+    <!-- داشبورد -->
+    <section class="dashboard">
+
+        <div class="card balance-card">
+            <h3>موجودی فعلی</h3>
+            <p id="total-balance">۰ تومان</p>
+        </div>
+
+        <div class="card income-card">
+            <h3>مجموع درآمد</h3>
+            <p id="total-income">۰ تومان</p>
+        </div>
+
+        <div class="card expense-card">
+            <h3>مجموع هزینه</h3>
+            <p id="total-expense">۰ تومان</p>
+        </div>
+
+    </section>
+
+    <!-- ثبت تراکنش -->
+    <section class="card transaction-card">
+        <h2>ثبت تراکنش جدید</h2>
+
+        <form id="transaction-form">
+
+            <input
+                    type="text"
+                    id="description"
+                    placeholder="عنوان تراکنش"
+                    required
+            >
+
+            <input
+                    type="text"
+                    id="amount"
+                    inputmode="numeric"
+                    placeholder="مبلغ"
+                    required
+            >
+
+            <select id="type">
+                <option value="income">درآمد</option>
+                <option value="expense">هزینه</option>
+            </select>
+
+            <button type="submit">ثبت تراکنش</button>
+
+        </form>
+    </section>
+
+    <!-- تاریخچه -->
+    <section class="card history-card">
+
+        <h2>تاریخچه تراکنش‌ها</h2>
+
+        <ul id="transaction-list">
+            <li class="empty-message">هنوز تراکنشی ثبت نشده است.</li>
+        </ul>
+
+    </section>
+
+</main>
+
+</body>
+</html>

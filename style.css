@@ -1,0 +1,239 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    background:
+            radial-gradient(circle at top right, #30205b, transparent 35%),
+            radial-gradient(circle at bottom left, #261947, transparent 35%),
+            #100e1b;
+    color: #f5f3ff;
+    padding: 40px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 950px;
+    margin: auto;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    color: #c4a5ff;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: #aaa2bd;
+    font-size: 14px;
+}
+
+.card {
+    background: #1c192a;
+    border: 1px solid #332b48;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 10px 30px #00000020;
+}
+
+.card h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #e8ddff;
+}
+
+.balance-form-card {
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+input,
+select {
+    flex: 1;
+    min-width: 150px;
+    padding: 14px;
+    border: 1px solid #403653;
+    border-radius: 10px;
+    background: #151321;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #a477ff;
+    box-shadow: 0 0 0 3px #a477ff20;
+}
+
+input::placeholder {
+    color: #827a96;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 13px 22px;
+    background: #8756df;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a477ff;
+    transform: translateY(-2px);
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.dashboard .card {
+    min-height: 130px;
+}
+
+.dashboard h3 {
+    color: #aaa2bd;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.dashboard p {
+    font-size: 20px;
+    font-weight: 700;
+    direction: ltr;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #6338a8, #38205f);
+}
+
+.income-card p {
+    color: #4adea3;
+}
+
+.expense-card p {
+    color: #ff6b82;
+}
+
+.transaction-card {
+    margin-bottom: 25px;
+}
+
+.history-card ul {
+    list-style: none;
+}
+
+.transaction-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid #332b48;
+}
+
+.transaction-item:last-child {
+    border-bottom: none;
+}
+
+.transaction-info h4 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.transaction-info small {
+    color: #938ba7;
+}
+
+.transaction-amount {
+    font-weight: 700;
+    direction: ltr;
+    white-space: nowrap;
+}
+
+.transaction-amount.income {
+    color: #4adea3;
+}
+
+.transaction-amount.expense {
+    color: #ff6b82;
+}
+
+.delete-button {
+    background: #452331;
+    color: #ff8095;
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+.delete-button:hover {
+    background: #702d43;
+}
+
+.empty-message {
+    color: #938ba7;
+    text-align: center;
+    padding: 20px 0;
+}
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 25px 12px;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard .card {
+        min-height: 100px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input,
+    select,
+    form button {
+        width: 100%;
+    }
+
+    .transaction-item {
+        flex-wrap: wrap;
+    }
+}
